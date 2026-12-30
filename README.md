@@ -2,6 +2,8 @@
 
 用 Python 调度 AI 短片制作。**按镜头生产画面，锁画后按台词配音，交付时逐包核对画面。** 改一句词可以只重录那一句，移动台词起点也能复用原录音。
 
+> 🎬 **最新成片展示**　[《赤星，机械冲突》 · 在哔哩哔哩观看 ↗](https://www.bilibili.com/video/BV1aX2zzAEd3/)
+
 [快速验证](#快速验证) · [分镜与调度](docs/workflow.md) · [接入模型和工具](docs/adapters.md) · [查看大图](docs/architecture.svg) · [MIT](LICENSE)
 
 ![短片生产关系图。三种镜头来源汇入静音锁画。角色台词在锁画后生成和对齐，经独立混音后与原视频流封装并复核。](docs/architecture.svg)
